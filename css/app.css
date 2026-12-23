@@ -49,5 +49,5 @@ h1 em{color:var(--ac);font-style:italic}
 .ci{border:1.5px solid currentColor;border-radius:50%;padding:0 .4em;font-weight:inherit}
 .bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:3px}.bar i{display:block;height:100%;background:var(--ac)}
 @media(max-width:520px){header.hero{flex-direction:column;align-items:flex-start}.fl{width:60%;align-self:flex-end}}
-@media(max-width:520px){input[type=text],select,textarea{font-size:16px}}
+@media(max-width:520px){input[type=text],select,textarea{font-size:16px}nav,.sub{gap:0}nav button,.sub button{flex:1 0 auto;padding:10px 4px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
