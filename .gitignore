@@ -3,3 +3,7 @@ tools/
 docs/
 # cadangan prototipe lama, sudah dipecah ke index.html, css/, dan js/
 IELTS Mock Test dan Rencana Belajar.html
+# catatan lokal dan graf, repo ini publik
+CLAUDE.md
+Knowledge.md
+graphify-out/
