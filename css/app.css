@@ -26,7 +26,7 @@ th{background:var(--bg)}
 .pass{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:16.5px;line-height:1.7;max-width:68ch}
 .q{padding:8px 0;border-bottom:1px solid var(--line)}
 .q p{margin:0 0 4px}
-input[type=text],select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 8px;max-width:100%}
+input[type=text],input[type=number],input[type=date],select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 8px;max-width:100%}
 textarea{width:100%;min-height:220px}
 .r{font-size:14px;margin-left:6px}.ok{color:var(--ok)}.no{color:var(--bad)}
 .row{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
@@ -49,5 +49,30 @@ h1 em{color:var(--ac);font-style:italic}
 .ci{border:1.5px solid currentColor;border-radius:50%;padding:0 .4em;font-weight:inherit}
 .bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:3px}.bar i{display:block;height:100%;background:var(--ac)}
 @media(max-width:520px){header.hero{flex-direction:column;align-items:flex-start}.fl{width:60%;align-self:flex-end}}
-@media(max-width:520px){input[type=text],select,textarea{font-size:16px}nav,.sub{gap:0}nav button,.sub button{flex:1 0 auto;padding:10px 4px;font-size:14px}}
+@media(max-width:520px){input[type=text],input[type=number],input[type=date],select,textarea{font-size:16px}nav,.sub{gap:0}nav button,.sub button{flex:1 0 auto;padding:10px 2px;font-size:14px}}
+.f{display:block;margin:8px 0;font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{display:block;width:100%;margin-top:2px;font-weight:400}
+.f textarea{min-height:130px}
+.clock{position:sticky;top:calc(env(safe-area-inset-top,0px) + 45px);background:var(--bg);z-index:4;margin:0;padding:4px 0}
+.ans{display:flex;align-items:center;gap:8px;margin:5px 0}.ans span{width:2.2em;text-align:right;color:var(--mut)}.ans input{flex:1;min-width:0}
+.mark{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}.mark span{flex:1 1 180px;overflow-wrap:anywhere}
+.tog{background:none;border:1px solid currentColor;border-radius:99px;padding:6px 12px;font:inherit;font-weight:600;cursor:pointer}
+.item{display:block;width:100%;text-align:left;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:6px;font:inherit;cursor:pointer;overflow-wrap:anywhere}.item .m{display:block}
+.note{white-space:pre-wrap;overflow-wrap:anywhere}
+.sheet,.marks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));column-gap:18px;align-items:start}
+.marks{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+/* layar sentuh (HP, tablet, iPad): sasaran minimal 44px, huruf isian 16px agar tidak memicu zoom */
+@media(pointer:coarse){
+input[type=text],input[type=number],input[type=date],select,textarea{font-size:16px;min-height:44px}
+input[type=file],nav button,.sub button,.btn,.btn.g,.tog{min-height:44px}
+summary{padding:10px 0}
+.row{min-height:44px;align-items:center}.row input{width:24px;height:24px;margin-top:0}.row label{flex:1;padding:8px 0}
+}
+/* tablet mendatar dan laptop */
+@media(min-width:900px){
+main,header.hero,.band{max-width:1080px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.split .pass{position:sticky;top:56px;max-height:calc(100vh - 70px);overflow-y:auto}
+.card .f{max-width:520px}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
